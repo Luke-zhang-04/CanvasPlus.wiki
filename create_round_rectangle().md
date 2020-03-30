@@ -15,7 +15,7 @@ canvas = CanvasPlus(root, width=800, height=800, background = "white")
 canvas.pack()
 
 canvas.create_round_rectangle(400, 400, 500, 500, radius = 75, fill = "blue", outline = "orange", width = 5)
-canvas.create_round_rectangle(100, 250, 300, 410, radius = 25, fill = "#f4f4f4", outline = "black", width =3)
+canvas.create_round_rectangle(100, 250, 300, 410, radius = 25, fill = "#f4f4f4", outline = "black", width = 3)
 canvas.create_round_rectangle(500, 600, 700, 800, radius = 10, fill = "red", width = 0)
 
 canvas.update()
