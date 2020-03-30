@@ -1,4 +1,4 @@
-# create_round_rectangle #
+# canvas.create_round_rectangle() #
 There's no easy way to create a rectangle with rounded corners. This method makes it easy.
 ```python
 from numbers import Real
