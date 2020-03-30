@@ -1,4 +1,4 @@
-# create_arrow #
+# canvas.create_arrow() #
 Creating arrows in Tkinter canvas is cumbersome and annoying. This method lets you specify the point of the arrow and it's dimensions rather than all the points.
 ```python
 from numbers import Real
