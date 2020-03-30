@@ -15,8 +15,8 @@ canvas = CanvasPlus(root, width=800, height=800, background = "white")
 canvas.pack()
 
 canvas.create_arrow(600, 600, 50, 50, 150, 20, fill = "grey", outline = "black")
-canvas.create_arrow(100, 100, 10, 10, 200, 5, fill="green", outline="#39f7a2", width="5")
-canvas.create_arrow(300, 300, 100, 100, 400, 50, fill="red", outline="gold", width="3")
+canvas.create_arrow(100, 100, 10, 10, 200, 5, fill="green", outline="#39f7a2", width=5)
+canvas.create_arrow(300, 300, 100, 100, 400, 50, fill="red", outline="gold", width=3)
 
 canvas.update()
 canvas.mainloop()
