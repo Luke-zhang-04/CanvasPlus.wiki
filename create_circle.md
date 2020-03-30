@@ -2,7 +2,7 @@
 create_oval kinda sucks (ngl); it is much more intuitive to use this method.
 ```python
 from numbers import Real
-def create_circle(self, x: Real, y: Real, radius: Real, **kwargs) ->int
+def create_circle(self, x: Real, y: Real, radius: Real, **kwargs) -> int
 ```
 
 Creates a circle with the centre ```x```, ```y```, and a radius, rather than ```create_oval(x1, y1, x2, y2, **kwargs)```, which can be unintuitive to use in many situations.
