@@ -9,7 +9,7 @@ from tkinter import Tk
 
 root = Tk()
 canvas = CanvasPlus(
-    root, width=self.resolution[0], height=self.resolution[1], background = "white", highlightthickness = 0
+    root, width = 800, height = 800, background = "white"
 )
 canvas.pack()
 canvas.update()
