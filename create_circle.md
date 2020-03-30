@@ -1,5 +1,5 @@
 # create_circle #
-create_oval kinda sucks (ngl); it is much more intuitive to use this funciton
+create_oval kinda sucks (ngl); it is much more intuitive to use this method.
 ```python
 from numbers import Real
 def create_circle(self, x: Real, y: Real, radius: Real, **kwargs) ->int
