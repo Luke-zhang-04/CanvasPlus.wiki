@@ -11,9 +11,11 @@ Creates a circle with the centre ```x```, ```y```, and a radius, rather than ```
 ```python
 from tkinter import Tk
 from canvasplus import CanvasPlus
+
 root = Tk()
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
 canvas.pack()
+
 canvas.create_circle(300, 300, 100, fill = "black", outline = "green", width = 3)
 canvas.create_circle(300, 100, 75, fill = "#373737", outline = "red")
 canvas.create_circle(500, 500, 5, fill = "blue", outline = "grey50", width = 1)
