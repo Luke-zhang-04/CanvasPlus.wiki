@@ -4,6 +4,7 @@ There's no easy way to create a rectangle with rounded corners. This method make
 from numbers import Real
 def create_round_rectangle(self, x1: Real, y1: Real, x2: Real, y2: Real, radius: Real = 25, **kwargs) -> int
 ```
+Also, making a rectangle with 4 circles is quite laborious and is something to avoid.
 ## Example: ##
 ```python
 from tkinter import Tk
