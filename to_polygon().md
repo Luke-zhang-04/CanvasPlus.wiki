@@ -1,4 +1,4 @@
-# canvas.poly(), or canvas.to_polygon() #
+# canvas.to_polygon(), or canvas.poly() #
 Since a rectangle can't be properly rotated, it must be converted into a polygon first. This way, it can be rotated freely.
 ```python
 def to_polygon(self, obj:int) -> int
