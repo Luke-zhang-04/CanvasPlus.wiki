@@ -167,6 +167,32 @@ Hello world!
 
 ***
 ## create_frame() ##
+Puts a frame widget on the canvas
+```python
+from numbers import Real
+from typing import Tuple
+from tkinter import Entry
+def create_entry(self, x: Real, y: Real, **kwargs) -> Tuple[int, Entry]
+```
+### Example: ###
+```python
+from CanvasPlus import CanvasPlus
+from tkinter import Tk, StringVar
+
+root = Tk()
+canvas = CanvasPlus(root, width=800, height=800, background = "white")
+canvas.pack()
+
+canvas.create_frame(
+    400, 400, anchor = "center", text = "My frame", height = 100, width = 200,
+    bg = "black", fg = "white", highlightbackground = "black"
+)
+
+canvas.update()
+canvas.mainloop()
+```
+![Screen Shot 2020-03-31 at 7 28 53 PM](https://user-images.githubusercontent.com/55749227/78084331-dd5e2280-7385-11ea-9e6c-db2d0f6a1946.png)
+
 ## create_label() ##
 ## create_labelframe() ##
 ## create_listbox() ##
