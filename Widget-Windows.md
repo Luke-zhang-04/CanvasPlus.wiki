@@ -6,7 +6,7 @@ Using the provided methods also simplify the process greatly, making it more beg
 1. [Button](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_button)
 2. [Checkbutton](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_checkbutton)
 3. [Entry](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_entry)
-    - [Getting Values from an Entry on Click]
+    - [Getting Values from an Entry on Click](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#getting-values-from-an-entry-on-click)
 4. [Frame](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_frame)
 5. [Label](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_label)
 6. [LabelFrame](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_labelframe)
@@ -109,6 +109,62 @@ canvas.mainloop()
 ![Screen Shot 2020-03-31 at 6 20 49 PM](https://user-images.githubusercontent.com/55749227/78080497-5c4e5d80-737c-11ea-9c29-19fce5307291.png)
 
 ### Getting Values from an Entry on Click ###
+A use for the Entry and Button widgets is to submit a form when a button is clicked.
+```python
+from CanvasPlus import CanvasPlus
+from tkinter import Tk, StringVar
+
+root = Tk()
+canvas = CanvasPlus(root, width=800, height=800, background = "white")
+canvas.pack()
+
+#create an entry and set it's default value
+content = StringVar()
+canvas.create_entry(400, 400, anchor = "center", textvariable = content, fg = "black", bg = "white")
+content.set("Hello, world!")
+
+#create button to print the value in the previously created entry
+canvas.create_button(
+    400, 425, anchor = "center", text = "button", width = 50, highlightbackground = "green",
+    command = lambda e = content: print(e.get())
+)
+
+canvas.update()
+canvas.mainloop()
+```
+This implementation acheives a simillar outcome
+```python
+from CanvasPlus import CanvasPlus
+from tkinter import Tk, StringVar
+
+root = Tk()
+canvas = CanvasPlus(root, width=800, height=800, background = "white")
+canvas.pack()
+
+def output(var):
+    print(var.get())
+
+#create an entry and set it's default value
+content = StringVar()
+canvas.create_entry(400, 400, anchor = "center", textvariable = content, fg = "black", bg = "white")
+content.set("Hello, world!")
+
+#create button to print the value in the previously cretaed entry
+canvas.create_button(
+    400, 425, anchor = "center", text = "button", width = 50, highlightbackground = "green",
+    command = lambda e = content: output(e)
+)
+
+canvas.update()
+canvas.mainloop()
+```
+![Screen Shot 2020-03-31 at 7 00 24 PM](https://user-images.githubusercontent.com/55749227/78082798-e3520480-7381-11ea-93fc-29646b1c2420.png)
+<br>When the button is clicked:
+<br>stdout:
+```stdout
+Hello world!
+```
+
 ***
 ## create_frame() ##
 ## create_label() ##
