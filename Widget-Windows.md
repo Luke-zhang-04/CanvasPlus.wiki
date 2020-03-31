@@ -1,11 +1,12 @@
 # Widget Windows #
 Creating widgets onto the canvas used to be a pain. Now, it's easier and takes just 1 method to do so.
 Using the provided methods also simplify the process greatly, making it more beginner-friendly.
-
+***
 ## Table of Contents ##
 1. [Button](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_button)
 2. [Checkbutton](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_checkbutton)
 3. [Entry](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_entry)
+    - [Getting Values from an Entry on Click]
 4. [Frame](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_frame)
 5. [Label](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_label)
 6. [LabelFrame](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_labelframe)
@@ -18,10 +19,10 @@ Using the provided methods also simplify the process greatly, making it more beg
 13. [Spinbox](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_spinbox)
 14. [Text](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_text_widget)
 15. [Toplevel](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_toplevel)
-
+***
 ## Important Note: ##
 **kwargs are automatically allocated to the correct element, i.e background will be "allocated" towards the widget while "anchor" will be allocated to the window creation
-
+***
 ## create_button() ##
 Puts a button on the canvas
 ```python
@@ -33,6 +34,7 @@ def create_button(self, x: Real, y: Real, **kwargs) -> Tuple[int, Button]
 ### Example: ###
 ```python
 from CanvasPlus import CanvasPlus
+from tkinter import Tk
 
 root = Tk()
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
@@ -47,8 +49,8 @@ canvas.update()
 canvas.mainloop()
 ```
 ![Screen Shot 2020-03-31 at 4 33 06 PM](https://user-images.githubusercontent.com/55749227/78072544-4e451080-736d-11ea-9116-88daa264acae.png)
-For more on tkinter button, go to [https://effbot.org/tkinterbook/button.htm](https://effbot.org/tkinterbook/button.htm)
-
+<br>For more on tkinter button, go to [https://effbot.org/tkinterbook/button.htm](https://effbot.org/tkinterbook/button.htm)
+***
 ## create_checkbutton() ##
 Puts a checkbutton on the canvas
 ```python
@@ -60,6 +62,7 @@ def create_checkbutton(self, x: Real, y: Real, **kwargs) -> Tuple[int, Checkbutt
 ### Example: ###
 ```python
 from CanvasPlus import CanvasPlus
+from tkinter import Tk
 
 root = Tk()
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
@@ -75,8 +78,38 @@ canvas.update()
 canvas.mainloop()
 ```
 ![Screen Shot 2020-03-31 at 4 38 24 PM](https://user-images.githubusercontent.com/55749227/78072996-0c689a00-736e-11ea-84d7-28edcd3afae7.png)
+<br>For more on tkinter checkbutton, go to [https://effbot.org/tkinterbook/checkbutton.htm](https://effbot.org/tkinterbook/checkbutton.htm)
 
+***
 ## create_entry() ##
+Puts an entry box on the canvas
+```python
+from numbers import Real
+from typing import Tuple
+from tkinter import Entry
+def create_entry(self, x: Real, y: Real, **kwargs) -> Tuple[int, Entry]
+```
+### Example: ###
+```python
+from CanvasPlus import CanvasPlus
+from tkinter import Tk, StringVar
+
+root = Tk()
+canvas = CanvasPlus(root, width=800, height=800, background = "white")
+canvas.pack()
+
+content = StringVar()
+canvas.create_entry(400, 400, anchor = "center", textvariable = content, fg = "black", bg = "white")
+content.set("a default value")
+
+canvas.update()
+canvas.mainloop()
+
+```
+![Screen Shot 2020-03-31 at 6 20 49 PM](https://user-images.githubusercontent.com/55749227/78080497-5c4e5d80-737c-11ea-9c29-19fce5307291.png)
+
+### Getting Values from an Entry on Click ###
+***
 ## create_frame() ##
 ## create_label() ##
 ## create_labelframe() ##
