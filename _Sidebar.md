@@ -2,12 +2,27 @@
 [Home](https://github.com/Luke-zhang-04/CanvasPlus/wiki)
 
 ### Creating shapes ###
-[create_arrow()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/create_arrow())
-[create_circle()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/create_circle())
-[create_round_rectangle()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/create_round_rectangle())
+- [create_arrow()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/create_arrow())
+- [create_circle()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/create_circle())
+- create_round_rectangle()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/create_round_rectangle())
 
 ### Transfomations ###
-[rotate()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/rotate())
+- [rotate()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/rotate())
 
 ### Conversions ###
-[to_polygon() or poly()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/to_polygon())
+- [to_polygon() or poly()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/to_polygon())
+
+### Widget Windows ###
+- [Button](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_button)
+- [Checkbutton](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_checkbutton)
+- [Entry](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_entry)
+    - [Getting Values from an Entry on Click](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#getting-values-from-an-entry-on-click)
+- [Frame](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_frame)
+- [Label](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_label)
+- [LabelFrame](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_labelframe)
+- [Listbox](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_listbox)
+- [PanedWindow](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_panedwindow)
+- [RadioButton](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_radiobutton)
+- [Scale](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_scale)
+- [Scrollbar](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_scrollbar)
+- [Spinbox](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_spinbox)
