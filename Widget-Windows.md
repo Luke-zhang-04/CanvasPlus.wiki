@@ -12,13 +12,11 @@ For information on tkinter widgets, take a look at [effbot.org](http://effbot.or
 5. [Label](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_label)
 6. [LabelFrame](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_labelframe)
 7. [Listbox](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_listbox)
-9. [PanedWindow](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_panedwindow)
-10. [RadioButton](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_radiobutton)
-11. [Scale](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_scale)
-12. [Scrollbar](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_scrollbar)
-13. [Spinbox](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_spinbox)
-14. [Text](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_text_widget)
-15. [Toplevel](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_toplevel)
+8. [PanedWindow](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_panedwindow)
+9. [RadioButton](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_radiobutton)
+10. [Scale](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_scale)
+11. [Scrollbar](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_scrollbar)
+12. [Spinbox](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_spinbox)
 ***
 ## Important Note: ##
 **kwargs are automatically allocated to the correct element, i.e background will be "allocated" towards the widget while "anchor" will be allocated to the window creation
@@ -175,7 +173,7 @@ def create_frame(self, x: Real, y: Real, **kwargs) -> Tuple[int, Frame]
 ### Example: ###
 ```python
 from CanvasPlus import CanvasPlus
-from tkinter import Tk, StringVar
+from tkinter import Tk
 
 root = Tk()
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
@@ -202,7 +200,7 @@ def create_label(self, x: Real, y: Real, **kwargs) -> Tuple[int, Label]
 ### Example: ###
 ```python
 from CanvasPlus import CanvasPlus
-from tkinter import Tk, StringVar
+from tkinter import Tk
 
 root = Tk()
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
@@ -229,7 +227,7 @@ def create_labelframe(self, x: Real, y: Real, **kwargs) -> Tuple[int, LabelFrame
 ### Example: ###
 ```python
 from CanvasPlus import CanvasPlus
-from tkinter import Tk, StringVar
+from tkinter import Tk
 
 root = Tk()
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
@@ -257,7 +255,7 @@ def create_listbox(self, x: Real, y: Real, **kwargs) -> Tuple[int, Listbox]
 ### Example: ###
 ```python
 from CanvasPlus import CanvasPlus
-from tkinter import Tk, StringVar
+from tkinter import Tk
 
 root = Tk()
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
@@ -287,7 +285,7 @@ def create_pannedwindow(self, x: Real, y: Real, **kwargs) -> Tuple[int, PanedWin
 ### Example: ###
 ```python
 from CanvasPlus import CanvasPlus
-from tkinter import Tk, StringVar, Label
+from tkinter import Tk, Label
 
 root = Tk()
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
@@ -316,7 +314,7 @@ def create_radiobutton(self, x: Real, y: Real, **kwargs) -> Tuple[int, Radiobutt
 ### Example: ###
 ```python
 from CanvasPlus import CanvasPlus
-from tkinter import Tk, StringVar, Label
+from tkinter import Tk, StringVar
 
 root = Tk()
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
@@ -335,7 +333,9 @@ content = StringVar()
 content.set("1") # initialize
 
 for text, mode in MODES:
-    button = canvas.create_radiobutton(400, 400+counter*25, text = text, variable = content, value = mode, anchor = "center")
+    button = canvas.create_radiobutton(
+        400, 400+counter*25, text = text, variable = content, value = mode, anchor = "center"
+    )
     counter += 1
 
 canvas.update()
@@ -344,7 +344,76 @@ canvas.mainloop()
 ![Screen Shot 2020-03-31 at 8 33 15 PM](https://user-images.githubusercontent.com/55749227/78087364-dab3fb00-738e-11ea-852d-5d838e60c514.png)
 ***
 ## create_scale() ##
+Puts scale on the canvas
+```python
+from numbers import Real
+from typing import Tuple
+from tkinter import Scale
+def create_scale(self, x: Real, y: Real, **kwargs) -> Tuple[int, Scale]
+```
+### Example: ###
+```python
+from CanvasPlus import CanvasPlus
+from tkinter import Tk
+
+root = Tk()
+canvas = CanvasPlus(root, width=800, height=800, background = "white")
+canvas.pack()
+
+canvas.create_scale(
+    400, 400, anchor = "center", from_ = 0, to = 100,
+    bg = "black", fg = "white"
+)
+
+canvas.update()
+canvas.mainloop()
+```
+![screen_recording](https://user-images.githubusercontent.com/55749227/78087733-07b4dd80-7390-11ea-820f-5ede438fd3a4.gif)
+***
 ## create_scrollbar() ##
+Puts a scrollbar on the canvas
+```python
+from numbers import Real
+from typing import Tuple
+from tkinter import Scrollbar
+def create_scrollbar(self, x: Real, y: Real, **kwargs) -> Tuple[int, Scrollbar]
+```
+### Example: ###
+```python
+from CanvasPlus import CanvasPlus
+from tkinter import Tk
+
+root = Tk()
+canvas = CanvasPlus(root, width=800, height=800, background = "white")
+canvas.pack()
+
+canvas.create_scrollbar(400, 400, anchor = "center", bg = "black")
+
+canvas.update()
+canvas.mainloop()
+```
+![Screen Shot 2020-03-31 at 8 47 05 PM](https://user-images.githubusercontent.com/55749227/78087979-ca9d1b00-7390-11ea-8785-f10fb3984ee5.png)
+***
 ## create_spinbox() ##
-## create_text_widget() ##
-## create_toplevel() ##
+Puts a spinbox on the canvas
+```python
+from numbers import Real
+from typing import Tuple
+from tkinter import Spinbox
+def create_spinbox(self, x: Real, y: Real, **kwargs) -> Tuple[int, Spinbox]
+```
+### Example: ###
+```python
+from CanvasPlus import CanvasPlus
+from tkinter import Tk
+
+root = Tk()
+canvas = CanvasPlus(root, width=800, height=800, background = "white")
+canvas.pack()
+
+canvas.create_spinbox(400, 400, from_ = 0, to = 100)
+
+canvas.update()
+canvas.mainloop()
+```
+![Screen Shot 2020-03-31 at 8 50 41 PM](https://user-images.githubusercontent.com/55749227/78088148-4b5c1700-7391-11ea-93a4-ef262744df0b.png)
