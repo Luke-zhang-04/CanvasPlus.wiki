@@ -3,9 +3,9 @@ There's no easy way to rotate something in tkinter. Usually, there's a lot of ma
 ```python
 from numbers import Real
 from typing import Union
-def rotate(self, tagOrId: Union[int, str], x: Real, y: Real, amount: Real, unit: str = "rad", warn: bool = True) -> None
+def rotate(self, tagOrId: Union[int, str], x: Real, y: Real, amount: Real, unit: str = "rad", warn: bool = True) -> Tuple[Union[float, int]]
 ```
-Rotate obj on axis x, y by amount in degrees or radians clockwise. Turn warn off to prevent warnings.
+Rotate obj on axis x, y by amount in degrees or radians clockwise. Turn warn off to prevent warnings. Returns new coords.
 ## Example: ##
 ```python
 from tkinter import Tk
