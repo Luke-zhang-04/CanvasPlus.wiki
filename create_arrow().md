@@ -8,7 +8,7 @@ Create arrow with x1, y1 as the tip; headWith, headLengh as the length and width
 ## Example: ##
 ```python
 from tkinter import Tk
-from canvasplus import CanvasPlus
+from CanvasPlus import CanvasPlus
 root = Tk()
 
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
