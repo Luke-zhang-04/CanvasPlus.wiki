@@ -10,7 +10,7 @@ poly = to_polygon
 ## Example: ##
 ```python
 from tkinter import Tk
-from canvasplus import CanvasPlus
+from CanvasPlus import CanvasPlus
 root = Tk()
 
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
