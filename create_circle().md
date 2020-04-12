@@ -10,7 +10,7 @@ Creates a circle with the centre ```x```, ```y```, and a radius, rather than ```
 ## Example: ##
 ```python
 from tkinter import Tk
-from canvasplus import CanvasPlus
+from CanvasPlus import CanvasPlus
 
 root = Tk()
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
