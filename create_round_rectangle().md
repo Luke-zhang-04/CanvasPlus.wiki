@@ -8,7 +8,7 @@ Also, making a rectangle with 4 circles is quite laborious and is something to a
 ## Example: ##
 ```python
 from tkinter import Tk
-from canvasplus import CanvasPlus
+from CanvasPlus import CanvasPlus
 root = Tk()
 
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
