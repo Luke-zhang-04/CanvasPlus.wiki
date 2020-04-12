@@ -8,6 +8,7 @@
 
 ### Transfomations ###
 - [rotate()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/rotate())
+- [flip() or reflect()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/flip()-or-reflect())
 
 ### Conversions ###
 - [to_polygon() or poly()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/to_polygon())
