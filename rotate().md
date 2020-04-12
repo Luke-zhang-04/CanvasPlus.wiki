@@ -10,7 +10,7 @@ Rotate obj on axis x, y by amount in degrees or radians clockwise. Turn warn off
 ```python
 from tkinter import Tk
 import math
-from canvasplus import CanvasPlus
+from CanvasPlus import CanvasPlus
 root = Tk()
 
 canvas = CanvasPlus(root, width=800, height=800, background = "white")
