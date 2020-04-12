@@ -1,4 +1,4 @@
-# canvas.rotate() #
+# CanvasPlus.rotate() #
 There's no easy way to rotate something in tkinter. Usually, there's a lot of math and trig that is put into it. This method uses complex numbers to rotate a polygon clockwise in radians or degrees.
 ```python
 from numbers import Real
