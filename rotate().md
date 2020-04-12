@@ -2,9 +2,10 @@
 There's no easy way to rotate something in tkinter. Usually, there's a lot of math and trig that is put into it. This method uses complex numbers to rotate a polygon clockwise in radians or degrees.
 ```python
 from numbers import Real
-def rotate(self, obj: int, x: Real, y: Real, amount: Real, unit: str = "rad") -> None
+from typing import Union
+def rotate(self, tagOrId: Union[int, str], x: Real, y: Real, amount: Real, unit: str = "rad", warn: bool = True) -> None
 ```
-rotate obj on axis x, y by amount in degrees or radians clockwise
+Rotate obj on axis x, y by amount in degrees or radians clockwise. Turn warn off to prevent warnings.
 ## Example: ##
 ```python
 from tkinter import Tk
