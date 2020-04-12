@@ -14,6 +14,7 @@
 - [to_polygon() or poly()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/to_polygon())
 
 ### Widget Windows ###
+- [Widget Windows](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows)
 - [Button](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_button)
 - [Checkbutton](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_checkbutton)
 - [Entry](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows#create_entry)
