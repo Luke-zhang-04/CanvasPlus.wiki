@@ -1,6 +1,12 @@
 # Canvas Plus #
 [Home](https://github.com/Luke-zhang-04/CanvasPlus/wiki)
 
+### Async Transformations ###
+- [async_rotate()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/async_rotate())
+
+### Conversions ###
+- [to_polygon() or poly()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/to_polygon())
+
 ### Creating shapes ###
 - [create_arrow()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/create_arrow())
 - [create_circle()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/create_circle())
@@ -9,9 +15,6 @@
 ### Transfomations ###
 - [rotate()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/rotate())
 - [flip() or reflect()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/flip()-or-reflect())
-
-### Conversions ###
-- [to_polygon() or poly()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/to_polygon())
 
 ### Widget Windows ###
 - [Widget Windows](https://github.com/Luke-zhang-04/CanvasPlus/wiki/Widget-Windows)
