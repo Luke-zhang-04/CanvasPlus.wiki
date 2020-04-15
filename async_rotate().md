@@ -29,28 +29,22 @@ rect4 = canvas.clone(rect1)
 
 async def _test():
     await asyncio.gather(
-        canvas.async_rotate(rect1, 300, 300, 5, 2*math.pi, unit = "r", fps = 24),
-        canvas.async_rotate(rect2, 500, 500, 5, 2*math.pi, unit = "rad", fps = 24),
-        canvas.async_rotate(rect3, 300, 500, 5, 360, unit = "d", fps = 24),
-        canvas.async_rotate(rect4, 500, 300, 5, 360, unit = "deg", fps = 24)
+        canvas.async_rotate(rect1, 300, 300, 1, 2*math.pi, unit = "r", fps = 24),
+        canvas.async_rotate(rect2, 500, 500, 1, 2*math.pi, unit = "rad", fps = 24),
+        canvas.async_rotate(rect3, 300, 500, 1, 360, unit = "d", fps = 24),
+        canvas.async_rotate(rect4, 500, 300, 1, 360, unit = "deg", fps = 24)
     )
     await asyncio.gather(
-        canvas.async_rotate(rect1, 300, 300, 5, -2*math.pi, unit = "r", fps = 24),
-        canvas.async_rotate(rect2, 500, 500, 5, -2*math.pi, unit = "rad", fps = 24),
-        canvas.async_rotate(rect3, 300, 500, 5, -360, unit = "d", fps = 24),
-        canvas.async_rotate(rect4, 500, 300, 5, -360, unit = "deg", fps = 24)
+        canvas.async_rotate(rect1, 200, 200, .25, .5*math.pi, unit = "r", fps = 24),
+        canvas.async_rotate(rect2, 600, 600, .25, .5*math.pi, unit = "rad", fps = 24),
+        canvas.async_rotate(rect3, 200, 600, .25, 90, unit = "d", fps = 24),
+        canvas.async_rotate(rect4, 600, 200, .25, 90, unit = "deg", fps = 24)
     )
     await asyncio.gather(
-        canvas.async_rotate(rect1, 200, 200, 1.125, .5*math.pi, unit = "r", fps = 24),
-        canvas.async_rotate(rect2, 600, 600, 1.125, .5*math.pi, unit = "rad", fps = 24),
-        canvas.async_rotate(rect3, 200, 600, 1.125, 90, unit = "d", fps = 24),
-        canvas.async_rotate(rect4, 600, 200, 1.125, 90, unit = "deg", fps = 24)
-    )
-    await asyncio.gather(
-        canvas.async_rotate(rect1, 200, 200, 1.125, -.5*math.pi, unit = "r", fps = 24),
-        canvas.async_rotate(rect2, 600, 600, 1.125, -.5*math.pi, unit = "rad", fps = 24),
-        canvas.async_rotate(rect3, 200, 600, 1.125, -90, unit = "d", fps = 24),
-        canvas.async_rotate(rect4, 600, 200, 1.125, -90, unit = "deg", fps = 24)
+        canvas.async_rotate(rect1, 200, 200, .25, -.5*math.pi, unit = "r", fps = 24),
+        canvas.async_rotate(rect2, 600, 600, .25, -.5*math.pi, unit = "rad", fps = 24),
+        canvas.async_rotate(rect3, 200, 600, .25, -90, unit = "d", fps = 24),
+        canvas.async_rotate(rect4, 600, 200, .25, -90, unit = "deg", fps = 24)
     )
 
 asyncio.run(_test())
