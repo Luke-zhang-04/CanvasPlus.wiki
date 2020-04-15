@@ -14,6 +14,7 @@
 - [create_round_rectangle()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/create_round_rectangle())
 
 ### Transfomations ###
+- [resize()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/resize())
 - [rotate()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/rotate())
 - [flip() or reflect()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/flip()-or-reflect())
 
