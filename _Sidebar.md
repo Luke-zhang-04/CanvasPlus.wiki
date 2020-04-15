@@ -2,6 +2,7 @@
 [Home](https://github.com/Luke-zhang-04/CanvasPlus/wiki)
 
 ### Async Transformations ###
+- [async_move()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/async_move())
 - [async_rotate()](https://github.com/Luke-zhang-04/CanvasPlus/wiki/async_rotate())
 
 ### Conversions ###
