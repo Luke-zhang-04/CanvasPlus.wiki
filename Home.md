@@ -31,7 +31,7 @@ git clone https://github.com/Luke-zhang-04/CanvasPlus.git
 ```
 or<br/>
 Clone the latest stable Release
-![Screen Shot 2020-04-15 at 11 26 54 PM](https://user-images.githubusercontent.com/55749227/79411325-991b7680-7f70-11ea-9415-84e978fb76ca.png)
+[![Screen Shot 2020-04-15 at 11 26 54 PM](https://user-images.githubusercontent.com/55749227/79411325-991b7680-7f70-11ea-9415-84e978fb76ca.png)](https://github.com/Luke-zhang-04/CanvasPlus/releases)
 ```python
 from CanvasPlus.canvasplus import CanvasPlus
 CanvasPlus()
