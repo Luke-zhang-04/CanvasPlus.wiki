@@ -16,14 +16,6 @@ Pip install this package
 ```
 pip install CanvasPlus
 ```
-```python
-from CanvasPlus import CanvasPlus
-CanvasPlus()
-```
-```python
-import CanvasPlus
-CanvasPlus.CanvasPlus()
-```
 ### Option 2: Github ###
 Download a zip file containing all files.
 ```
@@ -32,6 +24,18 @@ git clone https://github.com/Luke-zhang-04/CanvasPlus.git
 or<br/>
 Clone the latest stable Release
 [![Screen Shot 2020-04-15 at 11 26 54 PM](https://user-images.githubusercontent.com/55749227/79411325-991b7680-7f70-11ea-9415-84e978fb76ca.png)](https://github.com/Luke-zhang-04/CanvasPlus/releases)
+## Importing ##
+There are a few ways to import the module. It is advised that you do not import the entire module.
+### If an __init__.py file exists with the source code in a seperate directory ###
+```python
+from CanvasPlus import CanvasPlus
+CanvasPlus()
+```
+```python
+import CanvasPlus
+CanvasPlus.CanvasPlus()
+```
+### If there is no __init__.py file and the source code is in the same directory as your project ###
 ```python
 from CanvasPlus.canvasplus import CanvasPlus
 CanvasPlus()
