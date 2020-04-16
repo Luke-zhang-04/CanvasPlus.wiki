@@ -44,7 +44,7 @@ CanvasPlus()
 import CanvasPlus.canvasplus as CanvasPlus
 CanvasPlus.CanvasPlus()
 ```
-### If there is no \_\_init__.py file and the source code is in a different directory as your project (why would you do this?)###
+### If there is no \_\_init__.py file and the source code is in a different directory as your project (why would you do this?) ###
 ```python
 from canvasplus import CanvasPlus
 CanvasPlus()
