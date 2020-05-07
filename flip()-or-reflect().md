@@ -12,6 +12,9 @@ from tkinter import Tk
 from CanvasPlus import CanvasPlus
 root = Tk()
 
+canvas = CanvasPlus(root, width=800, height=800, background = "white")
+canvas.pack()
+
 #flip example
 a = canvas.create_polygon(500, 10, 500, 20, 550, 25, 600, 20, 600, 10, fill = "yellow", outline = "black")
 aPrime, aDoublePrime = canvas.clone(a), canvas.clone(a)
